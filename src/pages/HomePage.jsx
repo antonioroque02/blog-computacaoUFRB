@@ -68,7 +68,7 @@ function HomePage() {
       <section className="hero">
         <div className="hero-content">
           <div>
-            <h1>Blog de Computação de Antonio Roque</h1>
+            <h1>Blog de Computação-Antonio</h1>
             <p>
               A computação no Brasil cresce com força em áreas como desenvolvimento web, inteligência artificial,
               dados e educação. Este blog reúne ideias, tendências e reflexões sobre tecnologia em um país em
